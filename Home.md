@@ -39,3 +39,10 @@ Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising t
 > * FR5b: Remove user profile (Medium)
 > * FR5c: Save user name with completed tasks (Medium)
 > * FR5d: Save user name with upcoming tasks (Medium)
+
+## Non-Functional Requirement:
+* Usability: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time. 
+
+## Constraints:
+* The UI will be console-based.
+* Use latest version of dotnet (10 currently)
