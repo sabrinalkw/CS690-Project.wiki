@@ -21,27 +21,27 @@ Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising t
 
 ## Use Cases: 
 ### * UC1: Record upcoming care tasks.
-> * FR1a: Add upcoming care task. (High)
-> * FR1b: Add care task category. (High)
-> * FR1c: Store upcoming care tasks in persistent storage. (High)
+> * FR1a: Add care task category (to pick from). (Medium) - user will be picking task from a list of categories, if there is a new type of task it would be nice to be able to add it, but all initial needed tasks will be present).
+> * FR1b: Add upcoming care task (with date). (High - purpose of the app is to be able to add what task are coming up in the future.)
+> * FR1c: Store upcoming care tasks in persistent storage. (High - need to store data so that user can view what their edits have been.)
 ### * UC2: Record completed care tasks.
-> * FR2a: Mark care task as completed. (High)
-> * FR2b: Add completed care task. (High)
-> * FR2c: Store completed care tasks in persistent storage. (High)
+> * FR2a: Mark care task as completed. (High - Need to be able to take task from upcoming list to completed list so that user can remember task was completed.)
+> * FR2b: Add completed care task (if not in upcoming care task list). (High -  there might be some tasks that are already completed and not on the upcoming that the user will want to input (a backlog of the events)).
+> * FR2c: Store completed care tasks in persistent storage. (High - if the data isn't stored then one can't look up what they have entered. )
 ### * UC3: View upcoming care tasks. 
-> * FR3a: Display upcoming care tasks. (High)
-> * FR3b: Display upcoming care tasks only for selected user. (Low)
+> * FR3a: Display upcoming care tasks. (High - Vital to fulfill the business requirement, one has to see what they have entered.)
+> * FR3b: Display upcoming care tasks only for selected user. (Low - As there are multiple owners for one dog dividing responsibilities would be good for communication, but the app still works for tis purpose without it.)
 ### * UC4: View history of completed care tasks. 
-> * FR4a: Display completed care tasks. (High)
-> * FR4b: Sort completed care tasks by category. (Low)
+> * FR4a: Display completed care tasks. (High - main part of the business requirement to see what care tasks have been completed.)
+> * FR4b: Sort completed care tasks by category. (Low - Nice to have as the list of completed tasks grows, but not important for the initial version where tracking is just starting.)
 ### * UC5: Record user who is responsible for upcoming care task or who completed care task. 
-> * FR5a: Create user profile (Medium)
-> * FR5b: Remove user profile (Medium)
-> * FR5c: Save user name with completed tasks (Medium)
-> * FR5d: Save user name with upcoming tasks (Medium)
+> * FR5a: Create user profile (Medium - a nice to have for being able to see who added what tasks, but not necessary for being able to track tasks.)
+> * FR5c: Save user name with completed tasks (Low - nice to have, but not necessary for the main business requirement or any other functional requirements. )
+> * FR5d: Save user name with upcoming tasks (Medium - it would make it more user friendly, but the main purpose of the app (tracking tasks) works without it, it is necessary for FR3b.)
 
 ## Non-Functional Requirement:
 * Usability: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time. 
+Reasoning: This non-functional user requirement is important because if it takes too long to enter in data, it is less likely to be actually used by the user. 
 
 ## Constraints:
 * The UI will be console-based.
