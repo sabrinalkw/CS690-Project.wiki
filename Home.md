@@ -21,26 +21,26 @@ Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising t
 
 ## Use Cases: 
 ###  UC1: Record upcoming care tasks.
-> * FR1a: Add care task category (to pick from). 
-> * FR1b: Add upcoming care task (with date). 
-> * FR1c: Store upcoming care tasks in persistent storage.
+> * [FR1a: Add care task categories ](https://github.com/sabrinalkw/CS690-Project/issues/1)
+> * [FR1b: Add upcoming care task (with date)](https://github.com/sabrinalkw/CS690-Project/issues/2) 
+> * [FR1c: Store upcoming care tasks in persistent storage](https://github.com/sabrinalkw/CS690-Project/issues/3)
 ###  UC2: Record completed care tasks.
-> * FR2a: Mark care task as completed. 
-> * FR2b: Add completed care task (if not in upcoming care task list).
-> * FR2c: Store completed care tasks in persistent storage. 
+> * [FR2a: Mark care task as completed](https://github.com/sabrinalkw/CS690-Project/issues/4) 
+> * [FR2b: Add new completed care task](https://github.com/sabrinalkw/CS690-Project/issues/5)
+> * [FR2c: Store completed care tasks in persistent storage](https://github.com/sabrinalkw/CS690-Project/issues/6) 
 ###  UC3: View upcoming care tasks. 
-> * FR3a: Display upcoming care tasks. 
-> * FR3b: Display upcoming care tasks only for selected user. 
+> * [FR3a: Display upcoming care tasks](https://github.com/sabrinalkw/CS690-Project/issues/7)
+> * [FR3b: Display upcoming care tasks only for selected user](https://github.com/sabrinalkw/CS690-Project/issues/8) 
 ###  UC4: View history of completed care tasks. 
-> * FR4a: Display completed care tasks. 
-> * FR4b: Sort completed care tasks by category. 
+> * [FR4a: Display completed care tasks](https://github.com/sabrinalkw/CS690-Project/issues/9)
+> * [FR4b: Sort completed care tasks by category](https://github.com/sabrinalkw/CS690-Project/issues/10)
 ###  UC5: Record user who is responsible for upcoming care task or who completed care task. 
-> * FR5a: Create user profile 
-> * FR5b: Save user name with completed tasks 
-> * FR5c: Save user name with upcoming tasks 
+> * [FR5a: Create user profiles](https://github.com/sabrinalkw/CS690-Project/issues/11)
+> * [FR5b: Save user name with completed tasks](https://github.com/sabrinalkw/CS690-Project/issues/12)
+> * [FR5c: Save user name with upcoming tasks](https://github.com/sabrinalkw/CS690-Project/issues/13)
 
-## Non-Functional Requirement:
-* Usability: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time. 
+## Non-Functional Requirement: 
+> ### [NFR: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time.](https://github.com/sabrinalkw/CS690-Project/issues/14)
 
 ## Prioritization
 * **UC1: Record upcoming care tasks.** (_High_ : - user need to be able to input what tasks are coming up). 
