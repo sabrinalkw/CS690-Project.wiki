@@ -40,7 +40,7 @@ Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising t
 > * [FR5c: Save user name with upcoming tasks](https://github.com/sabrinalkw/CS690-Project/issues/13)
 
 ## Non-Functional Requirement: 
-> ### [NFR: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time.](https://github.com/sabrinalkw/CS690-Project/issues/14)
+> * [NFR: A trained user should be able to log an upcoming task in under 3 minutes 90% of the time.](https://github.com/sabrinalkw/CS690-Project/issues/14)
 
 ## Prioritization
 * **UC1: Record upcoming care tasks.** (_High_ : - user need to be able to input what tasks are coming up). 
