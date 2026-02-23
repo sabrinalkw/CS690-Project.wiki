@@ -68,5 +68,5 @@ __Use care (UC), Functional Requirement (FR), Non-Functional Requirement (NFR)__
 * The UI will be console-based.
 * Use latest version of dotnet (10 currently)
 
-## Prototyp:
-* 
+## Prototype:
+* [Link to prototype wiki](https://github.com/sabrinalkw/CS690-Project/wiki/Prototype)
