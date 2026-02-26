@@ -18,7 +18,7 @@ Back home, Ben finds a small pile of Fluffy’s vet receipts and medication boxe
 Fluffy barks for attention, and Ben sighs. He sets the papers aside, promising to figure out a better system—later.
 
 ## Business Requirement: 
-> ****Create a software to track upcoming and completed pet care tasks.****
+> ****Create a software to track upcoming and completed pet care tasks to increase pet owner's organization.****
 
 ## Use Cases: 
 __Use care (UC), Functional Requirement (FR), Non-Functional Requirement (NFR)__
