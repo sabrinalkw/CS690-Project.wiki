@@ -11,36 +11,60 @@
 
 # UI Design
 **UC1: Record Upcoming Care Tasks**
-* Choose: ADD NEW USER or EXISTING USER 
+* Choose: 
+    * a) NEW USER
+    * b) EXISTING USER
 * Existing User: 
     * Enter User name from list
-* Choose: UPCOMING TASK or COMPLETED TASK
-* Choose: VIEW TASKS or EDIT TASKS
-* Choose: ADD NEW TASK CATEGORY or CHOOSE TASK CATEGORY
-* Choose task category:
-    * Enter date & time
-    * Press submit 
+* Choose: 
+    * UPCOMING TASK 
+    * COMPLETED TASK
+* Choose: 
+    * VIEW TASKS 
+    * EDIT TASKS
+* Choose: 
+    * ADD NEW TASK CATEGORY 
+    * CHOOSE TASK CATEGORY
+* Choose task category from list
+* Enter date & time
+* Press submit 
 
 **UC2: Record Completed Care Tasks**
-* Choose: ADD NEW USER or EXISTING USER 
+* Choose: 
+    * ADD NEW USER
+    * EXISTING USER 
 * Existing User: 
-    * Enter User name from list
-* Choose: UPCOMING TASK or COMPLETED TASK
-* Choose: VIEW TASKS or EDIT TASKS
-* Choose: (a)ADD TASK THAT IS NOT SCHEDULED or (b)CHOOSE TASK TO MARK AS COMPLETED 
+    * Choose User name from list
+* Choose:
+    * UPCOMING TASK
+    * COMPLETED TASK
+* Choose: 
+    * VIEW TASKS 
+    * EDIT TASKS
+* Choose: 
+    * (a)ADD TASK THAT IS NOT SCHEDULED 
+    * (b)CHOOSE TASK TO MARK AS COMPLETED 
 * (a)ADD TASK THAT IS NOT SCHEDULED:
-    * Choose task category:
-        * Enter date & time
-        * Press submit 
+    * Choose task category from list:
+    * Enter date & time
+    * Press submit 
 * (b)CHOOSE TASK TO MARK AS COMPLETED 
 
 **UC3: View Upcoming Care Tasks**
-* Choose: ADD NEW USER or EXISTING USER 
+* Choose: 
+    * ADD NEW USER 
+    * EXISTING USER 
 * Existing User: 
     * Enter User name from list
-* Choose: UPCOMING TASK or COMPLETED TASK
-* Choose: VIEW TASKS or EDIT TASKS
-* Choose: (a)DISPLAY ALL TASKS or (b)FILTER TASKS BY USER
+* Choose: 
+    * UPCOMING TASK 
+    * COMPLETED TASK
+* Choose: 
+    * VIEW TASKS 
+    * EDIT TASKS
+* Choose: 
+    * (a)DISPLAY ALL TASKS 
+    * (b)FILTER TASKS BY USER
 * (a)DISPLAY ALL TASKS 
     * quit
 * (b)FILTER TASKS BY USER
@@ -48,12 +72,20 @@
     * quit
 
 **UC4: View History of Completed Care Tasks**
-* Choose: ADD NEW USER or EXISTING USER 
+* Choose:
+    * ADD NEW USER
+    * EXISTING USER 
 * Existing User: 
-    * Enter User name from list
-* Choose: UPCOMING TASK or COMPLETED TASK
-* Choose: VIEW TASKS or EDIT TASKS
-* Choose: (a)DISPLAY ALL TASKS or (b)FILTER TASKS BY CATEGORY
+    * Choose User name from list
+* Choose: 
+    * UPCOMING TASK
+    * COMPLETED TASK
+* Choose: 
+    * VIEW TASKS 
+    * EDIT TASKS
+* Choose: 
+    * (a)DISPLAY ALL TASKS 
+    * (b)FILTER TASKS BY CATEGORY
 * (a)DISPLAY ALL TASKS 
     * quit
 * (b)FILTER TASKS BY CATEOGRY
@@ -61,23 +93,35 @@
     * quit
 
 **UC5: Record user who is responsible for upcoming care task or who completed care task.**
-* Choose: ADD NEW USER or EXISTING USER 
+* Choose: 
+    * ADD NEW USER
+    * EXISTING USER 
 * Existing User: 
-    * Enter User name from list
-* Choose: (i)UPCOMING TASK or (ii)COMPLETED TASK
-* (i)UPCOMING TASK:
-    * Choose: VIEW TASKS or EDIT TASKS
-    * Choose: ADD NEW TASK CATEGORY or CHOOSE TASK CATEGORY
-    * Choose task category:
-        * Enter date & time
-        * Press submit 
-* (ii)COMPLETED TASK:
-    * Choose: VIEW TASKS or EDIT TASKS
-    * Choose: (a)ADD TASK THAT IS NOT SCHEDULED or (b)CHOOSE TASK TO MARK AS COMPLETED 
+    * Choose User name from list
+* Choose: 
+    * (i) UPCOMING TASK 
+    * (ii) COMPLETED TASK
+* (i) UPCOMING TASK:
+    * Choose: 
+         * VIEW TASKS 
+         * EDIT TASKS
+    * Choose: 
+         * ADD NEW TASK CATEGORY 
+         * CHOOSE TASK CATEGORY
+    * Choose task category
+    * Enter date & time
+    * Press submit 
+* (ii) COMPLETED TASK:
+    * Choose: 
+         * VIEW TASKS 
+         * EDIT TASKS
+    * Choose: 
+         * (a)ADD TASK THAT IS NOT SCHEDULED 
+         * (b)CHOOSE TASK TO MARK AS COMPLETED 
     * (a)ADD TASK THAT IS NOT SCHEDULED:
         * Choose task category:
-            * Enter date & time
-            * Press submit 
+        * Enter date & time
+        * Press submit 
     * (b)CHOOSE TASK TO MARK AS COMPLETED 
 
 # Architecture
