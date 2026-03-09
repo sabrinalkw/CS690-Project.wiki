@@ -1,5 +1,5 @@
 # Domain model
-<img width="849" height="531" alt="image" src="https://github.com/user-attachments/assets/0e1f5475-42ae-4e95-8fc6-9ded7e8ff56d" />
+<img width="850" height="553" alt="image" src="https://github.com/user-attachments/assets/acbfb592-d6e3-4437-822a-5cc0bdf1761f" />
 
 # Activity Diagrams
 <img width="592" height="644" alt="image" src="https://github.com/user-attachments/assets/688038b2-f088-4e1e-912a-f6753ad4ad59" /> 
