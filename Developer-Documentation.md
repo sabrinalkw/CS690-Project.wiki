@@ -4,7 +4,7 @@
 
 ### Clone the repository in your local
 * Run the following command to clone it in your local
-    *  git clone https://github.com/sabrinalkw/CS690-Project`
+    *  git clone https://github.com/sabrinalkw/CS690-Project
 
 ### Running
 * Go inside the project directory
