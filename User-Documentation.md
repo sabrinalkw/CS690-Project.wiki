@@ -15,8 +15,15 @@
 <img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/179ab5ad-6e10-4073-8cb6-20e2a200a140" />
 
 * Choose task category from list
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/6d4af8c5-3414-4f0b-97fc-e54aa110207a" />
+
 * Choose task from list
-* Enter date and time in ______ format
+<img width="203" height="76" alt="image" src="https://github.com/user-attachments/assets/bcc08e21-22c5-42fb-9a20-4cbf0b724d58" />
+
+* Enter date and time in m/d/y hr:min format
+<img width="633" height="35" alt="image" src="https://github.com/user-attachments/assets/2c79331f-1257-4540-b401-fd7866b9bba5" />
+
+
 * Enter _submit_ to save task. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/18c72b9e-992d-4d39-a740-11a7cae836aa" />
 
@@ -58,8 +65,15 @@
 
 * If _add new task_ was selected: 
     * Choose task category from list
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/8e5a102e-40dd-422f-a301-ef48b679033a" />
+
     * Choose task from list
-    * Enter date and time in ______ format
+<img width="203" height="76" alt="image" src="https://github.com/user-attachments/assets/87611078-5659-4eb4-aaa0-ffb0eb84a3ea" />
+
+    * Enter date and time in m/d/y hr:min format
+<img width="633" height="35" alt="image" src="https://github.com/user-attachments/assets/033765bd-0eb8-44cd-a555-94e96e98e7d1" />
+
+
     * Enter _submit_ to save task. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/df6f5082-fd08-479d-9547-b69cb911557f" />
 
@@ -90,6 +104,7 @@
 <img width="335" height="71" alt="image" src="https://github.com/user-attachments/assets/d2f1d179-e3fa-4a91-ae41-81b9d7168010" />
 
 * Enter in new user name.
+
 * Enter _submit_ to save name and return to main menu. 
 
 ### To add new task category or task before recording upcoming or completed tasks:
