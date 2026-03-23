@@ -3,52 +3,107 @@
 
 ## Usage
 ### To record upcoming care tasks:
-* You will see a menu to select _add new user_ or _choose user_, select _choose user_.
+* You will see a menu to select _new user_ or _current user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/49f63aa7-9609-4427-b2f8-9a609f274090" />
+* Choose user from list
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/00e308f3-e496-4b03-af87-c31302fc2f5d" />
+
 * Choose _upcoming task_
+<img width="351" height="78" alt="image" src="https://github.com/user-attachments/assets/f758709f-7262-421f-9d01-3fd68ac46bb2" />
+
 * Choose edit tasks
+<img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/179ab5ad-6e10-4073-8cb6-20e2a200a140" />
+
 * Choose task category from list
 * Choose task from list
 * Enter date and time in ______ format
-* Enter _submit_ to save task. You will be taken back to main menu. 
+* Enter _submit_ to save task. 
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/18c72b9e-992d-4d39-a740-11a7cae836aa" />
+
 
 
 ### To view upcoming care tasks:
-* You will see a menu to select _add new user_ or _choose user_, select _choose user_.
+* You will see a menu to select _new user_ or _curren user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/bbd22c0c-9f7c-4f8c-aaeb-d17211750361" />
+* Choose user from list: 
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/943f2dec-ba29-40f6-8d1d-fd348ccc7c50" />
+
 * Choose _upcoming task_
+<img width="351" height="78" alt="image" src="https://github.com/user-attachments/assets/19ea99b8-93a8-4af4-a468-80f5ee239efc" />
+
 * Choose view tasks
+<img width="318" height="74" alt="image" src="https://github.com/user-attachments/assets/fefe89c7-9389-4b74-b554-8e1f880fa4d2" />
+
 * Choose to _display all tasks_ or _filter tasks by user_.
-* Enter _quit_ to return to main menu. 
+
+* Enter _submit_ to return to main menu. 
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/1b10470e-f57d-4025-97b9-ccb046329c42" />
+
 
 ### To record completed care tasks:
-* You will see a menu to select _add new user_ or _choose user_, select _choose user_.
+* You will see a menu to select _new user_ or _current user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/4b3d4845-63ec-4a69-bc36-3397ce5f2ccd" />
+
+* Choose user from list
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/f27591e8-87ad-41c8-bc4a-910587c61852" />
+
 * Choose _completed task_
+<img width="345" height="81" alt="image" src="https://github.com/user-attachments/assets/4d1de1f7-6276-4e65-bea4-432dd7ba6de8" />
+
 * Choose edit tasks
+<img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/7d82413f-c025-478f-8a08-0aaae94cb908" />
+
 * Choose _add new task_ or _choose task previously inputted to be marked as complete_
+<img width="418" height="81" alt="image" src="https://github.com/user-attachments/assets/5b8f8a2e-763e-4a28-9c95-e3a3b86d78be" />
+
 * If _add new task_ was selected: 
     * Choose task category from list
     * Choose task from list
     * Enter date and time in ______ format
-    * Enter _submit_ to save task. You will be taken back to main menu. 
+    * Enter _submit_ to save task. 
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/df6f5082-fd08-479d-9547-b69cb911557f" />
+
 * If _choose task previously inputted to be marked as complete_ was selected: 
     * Choose task from list, it will be marked as complete and you will be taken back to main menu. 
 
 ### To view completed care tasks:
-* You will see a menu to select _add new user_ or _choose user_, select _choose user_.
+* You will see a menu to select _new user_ or _current user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/716f8791-3654-4a44-8d7d-a0754fb0316f" />
+* Choose user from list: 
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/d095268a-e37a-418a-98d1-25346e63671e" />
+
 * Choose _competed tasks_
+<img width="345" height="81" alt="image" src="https://github.com/user-attachments/assets/8bd4b599-0c84-4f96-9ca1-95f2596cfb5d" />
+
 * Choose view tasks
+<img width="318" height="74" alt="image" src="https://github.com/user-attachments/assets/d05549e3-f03d-43df-b158-25779c746584" />
+
 * Choose to _display all tasks_ or _filter tasks category_
     * if _filter tasks category_ was chosen, choose task category from list to view tasks in chosen category
-* Enter _quit_ to return to main menu. 
+
+* Enter _submit_ to return to main menu. 
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
+
 
 ### To add new user:
-* You will see a menu to select _add new user_ or _choose user_, select _add new user_.
+* You will see a menu to select _new user_ or _current user_, select _new user_.
+<img width="335" height="71" alt="image" src="https://github.com/user-attachments/assets/d2f1d179-e3fa-4a91-ae41-81b9d7168010" />
+
 * Enter in new user name.
 * Enter _submit_ to save name and return to main menu. 
 
 ### To add new task category or task before recording upcoming or completed tasks:
-* You will see a menu to select _add new user_ or _choose user_, select _choose user_.
+* You will see a menu to select _new user_ or _current user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/80374956-557b-4def-bb85-e3b2b537ab17" />
+* Choose user from list: 
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/8628d408-08b8-41f9-9733-640b94804c01" />
+
 * Choose _upcoming task_ or _completed tasks_
+<img width="345" height="81" alt="image" src="https://github.com/user-attachments/assets/8bd4b599-0c84-4f96-9ca1-95f2596cfb5d" />
+
 * Choose edit tasks
+<img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/645210f4-facd-404d-8aa6-f1d608add0be" />
+
 * Choose _add new task category_ or _add new task_
 * If _add new task category_ was selected:
     * Enter in category name
@@ -59,5 +114,7 @@
 * You can now  Choose task category from list
 * Choose task from list
 * Enter date and time in ______ format
-* Enter _submit_ to save task. You will be taken back to main menu. 
+* Enter _submit_ to save task.
+<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/81473d4f-160a-45d1-be1a-cc17260f0bcf" />
+
 
