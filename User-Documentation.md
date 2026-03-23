@@ -25,7 +25,7 @@
 <img width="633" height="35" alt="image" src="https://github.com/user-attachments/assets/2c79331f-1257-4540-b401-fd7866b9bba5" />
 
 
-* Enter _submit_ to save task. 
+* Enter _submit_ to save task and quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/18c72b9e-992d-4d39-a740-11a7cae836aa" />
 
 
@@ -47,7 +47,7 @@
 * Choose to _display all tasks_ or _filter tasks by user_.
 -->
 
-* Enter _submit_ to return to main menu. 
+* Enter _submit_ to quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/1b10470e-f57d-4025-97b9-ccb046329c42" />
 
 
@@ -65,25 +65,32 @@
 <img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/7d82413f-c025-478f-8a08-0aaae94cb908" />
 
 * Choose _add new task_ or _choose task previously inputted to be marked as complete_
-<img width="418" height="81" alt="image" src="https://github.com/user-attachments/assets/5b8f8a2e-763e-4a28-9c95-e3a3b86d78be" />
 
-* If _add new task_ was selected: 
-    * Choose task category from list
-<img width="234" height="98" alt="image" src="https://github.com/user-attachments/assets/115de22f-ec89-4743-8327-8256d58041be" />
+  <img width="418" height="81" alt="image" src="https://github.com/user-attachments/assets/5b8f8a2e-763e-4a28-9c95-e3a3b86d78be" />
 
-    * Choose task from list
-<img width="203" height="76" alt="image" src="https://github.com/user-attachments/assets/87611078-5659-4eb4-aaa0-ffb0eb84a3ea" />
+* If _add new task_ was selected:
 
-    * Enter date and time in m/d/y hr:min format
-<img width="633" height="35" alt="image" src="https://github.com/user-attachments/assets/033765bd-0eb8-44cd-a555-94e96e98e7d1" />
+  * Choose task category from list
 
-    * Enter _submit_ to save task.
-<img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/df6f5082-fd08-479d-9547-b69cb911557f" />
+    <img width="234" height="98" alt="image" src="https://github.com/user-attachments/assets/115de22f-ec89-4743-8327-8256d58041be" />
 
-* If _choose task previously inputted to be marked as complete_ was selected: 
-    * Choose task from list, it will be marked as complete.
- 
-<img width="616" height="78" alt="image" src="https://github.com/user-attachments/assets/433b7901-19f2-4b2f-a8b2-c43f4542fb39" />
+  * Choose task from list
+
+    <img width="203" height="76" alt="image" src="https://github.com/user-attachments/assets/87611078-5659-4eb4-aaa0-ffb0eb84a3ea" />
+
+  * Enter date and time in m/d/y hr:min format
+
+    <img width="633" height="35" alt="image" src="https://github.com/user-attachments/assets/033765bd-0eb8-44cd-a555-94e96e98e7d1" />
+
+  * Enter _submit_ to save task and quit.
+
+    <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/df6f5082-fd08-479d-9547-b69cb911557f" />
+
+* If _choose task previously inputted to be marked as complete_ was selected:
+
+  * Choose task from list, it will be marked as complete.
+
+    <img width="616" height="78" alt="image" src="https://github.com/user-attachments/assets/433b7901-19f2-4b2f-a8b2-c43f4542fb39" />
 
 ### To view completed care tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
@@ -103,7 +110,7 @@
     * if _filter tasks category_ was chosen, choose task category from list to view tasks in chosen category
 -->
 
-* Enter _submit_ to return to main menu. 
+* Enter _submit_ to quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
 
 <!--
