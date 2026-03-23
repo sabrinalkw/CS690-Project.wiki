@@ -32,6 +32,7 @@
 ### To view upcoming care tasks:
 * You will see a menu to select _new user_ or _curren user_, select _current user_.
 <img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/bbd22c0c-9f7c-4f8c-aaeb-d17211750361" />
+
 * Choose user from list: 
 <img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/943f2dec-ba29-40f6-8d1d-fd348ccc7c50" />
 
@@ -41,7 +42,9 @@
 * Choose view tasks
 <img width="318" height="74" alt="image" src="https://github.com/user-attachments/assets/fefe89c7-9389-4b74-b554-8e1f880fa4d2" />
 
+<!--
 * Choose to _display all tasks_ or _filter tasks by user_.
+-->
 
 * Enter _submit_ to return to main menu. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/1b10470e-f57d-4025-97b9-ccb046329c42" />
@@ -77,8 +80,10 @@
     * Enter _submit_ to save task. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/df6f5082-fd08-479d-9547-b69cb911557f" />
 
+<!--
 * If _choose task previously inputted to be marked as complete_ was selected: 
     * Choose task from list, it will be marked as complete and you will be taken back to main menu. 
+-->
 
 ### To view completed care tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
@@ -98,7 +103,7 @@
 * Enter _submit_ to return to main menu. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
 
-
+<!--
 ### To add new user:
 * You will see a menu to select _new user_ or _current user_, select _new user_.
 <img width="335" height="71" alt="image" src="https://github.com/user-attachments/assets/d2f1d179-e3fa-4a91-ae41-81b9d7168010" />
@@ -106,7 +111,8 @@
 * Enter in new user name.
 
 * Enter _submit_ to save name and return to main menu. 
-
+-->
+<!--
 ### To add new task category or task before recording upcoming or completed tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
 <img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/80374956-557b-4def-bb85-e3b2b537ab17" />
@@ -131,5 +137,4 @@
 * Enter date and time in ______ format
 * Enter _submit_ to save task.
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/81473d4f-160a-45d1-be1a-cc17260f0bcf" />
-
-
+-->
