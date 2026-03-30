@@ -1,7 +1,7 @@
 ### Download the executable
 * Go to the latest release:
     * [https://github.com/sabrinalkw/CS690-Project/releases](https://github.com/sabrinalkw/CS690-Project/releases)
-* Download the executable called `690Project.zip`
+* Download the executable called `CS690Project.zip`
 * Unzip it in your local
 
 ### Running the application
