@@ -2,6 +2,13 @@
 * You can follow the steps in the [deployment document](https://github.com/sabrinalkw/CS690-Project/wiki/Deployment-Document) to run it in your local.
 
 ## Usage
+
+### To add new user:
+* You will see a menu to select _new user_ or _current user_, select _new user_.
+<img width="335" height="71" alt="image" src="https://github.com/user-attachments/assets/d2f1d179-e3fa-4a91-ae41-81b9d7168010" />
+
+* Enter in new user name, this will be saved in persistent storage. 
+
 ### To record upcoming care tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
 <img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/49f63aa7-9609-4427-b2f8-9a609f274090" />
@@ -112,16 +119,6 @@
 
 * Enter _submit_ to quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
-
-<!--
-### To add new user:
-* You will see a menu to select _new user_ or _current user_, select _new user_.
-<img width="335" height="71" alt="image" src="https://github.com/user-attachments/assets/d2f1d179-e3fa-4a91-ae41-81b9d7168010" />
-
-* Enter in new user name.
-
-* Enter _submit_ to save name and return to main menu. 
--->
 
 <!--
 ### To add new task category or task before recording upcoming or completed tasks:
