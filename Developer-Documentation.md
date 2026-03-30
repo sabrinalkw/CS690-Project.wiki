@@ -8,14 +8,14 @@
 
 ### Testing
 * CD into the solution folder
-    * `cd 690Project`
+    * `cd CS690Project`
 * Run the test command
     * `dotnet test` 
     * If you can see the tests passing, you successfully have the development environment.
 
 ### Running
 * Go inside the project directory
-    * `cd 690Project` CD into solution
+    * `cd CS690Project` CD into solution
     * `cd Project` CD into project
     * `dotnet run`
 
@@ -31,5 +31,5 @@ The repository is protected so you can not directly commit to the main branch. P
 * Inside the solution directory
     * `dotnet publish`
     * Copy/paste `categories.txt` and `labels.txt` file to the publish folder noted in the output of the command
-    * `zip -r 690Project.zip *` to create the zip file of the executables
+    * `zip -r CS690Project.zip *` to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes
