@@ -9,6 +9,20 @@
 
 * Enter in new user name, this will be saved in persistent storage. 
 
+### To add new task category or task label: 
+* You will see a menu to select _new user_ or _current user_, select _current user_.
+<img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/49f63aa7-9609-4427-b2f8-9a609f274090" />
+
+* Choose user from list
+<img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/00e308f3-e496-4b03-af87-c31302fc2f5d" />
+
+* Choose _upcoming task_
+<img width="351" height="78" alt="image" src="https://github.com/user-attachments/assets/f758709f-7262-421f-9d01-3fd68ac46bb2" />
+
+* Choose edit tasks
+<img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/179ab5ad-6e10-4073-8cb6-20e2a200a140" />
+
+
 ### To record upcoming care tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
 <img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/49f63aa7-9609-4427-b2f8-9a609f274090" />
