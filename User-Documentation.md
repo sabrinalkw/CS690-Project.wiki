@@ -1,4 +1,4 @@
-## Run the application
+# # ## Run the application
 * You can follow the steps in the [deployment document](https://github.com/sabrinalkw/CS690-Project/wiki/Deployment-Document) to run it in your local.
 
 ## Usage
@@ -9,19 +9,46 @@
 
 * Enter in new user name, this will be saved in persistent storage. 
 
-### To add new task category or task label: 
+### To add new task category or task for existing category: 
 * You will see a menu to select _new user_ or _current user_, select _current user_.
 <img width="338" height="63" alt="image" src="https://github.com/user-attachments/assets/49f63aa7-9609-4427-b2f8-9a609f274090" />
 
 * Choose user from list
 <img width="179" height="69" alt="image" src="https://github.com/user-attachments/assets/00e308f3-e496-4b03-af87-c31302fc2f5d" />
 
-* Choose _upcoming task_
+* Choose _upcoming task_ or _completed task_ (does not matter) 
 <img width="351" height="78" alt="image" src="https://github.com/user-attachments/assets/f758709f-7262-421f-9d01-3fd68ac46bb2" />
 
-* Choose edit tasks
+* Choose _edit tasks_
 <img width="307" height="85" alt="image" src="https://github.com/user-attachments/assets/179ab5ad-6e10-4073-8cb6-20e2a200a140" />
 
+* Choose _add new task or category_
+<img width="414" height="66" alt="image" src="https://github.com/user-attachments/assets/8b674862-6e05-4380-ab48-fdcf4b14b5a7" />
+
+* Choose _add new category_ to add a new task and category or _add new task for existing category_ to add a new task label for a category that already exists
+<img width="517" height="69" alt="image" src="https://github.com/user-attachments/assets/9e65a554-cb71-43cf-9e9d-ba68cfc83223" />
+
+* If _add new task_ was selected:
+    * enter new category name
+
+    <img width="284" height="24" alt="image" src="https://github.com/user-attachments/assets/59528ac6-a720-4ce8-8a71-eb1185801d01" />
+   
+    * enter new task name to be in the new category you just entered
+
+    <img width="308" height="20" alt="image" src="https://github.com/user-attachments/assets/e22628c0-4bc1-4cb4-b78e-27db415b223a" />
+    
+    * you will be taken back to the menu for choosing a user from the list, please follow user guides ****To record upcoming care tasks**** or ****To record completed care tasks**** below to enter task using the new category and task you have created. 
+
+* If _add new task for existing category_ was selected:
+    * Choose category for task from list presented: 
+    
+    <img width="214" height="92" alt="image" src="https://github.com/user-attachments/assets/167a67b8-d599-4c90-9b08-4569d84b146e" />
+
+    * Enter new task name to be entered into previously selected category: 
+
+    <img width="308" height="20" alt="image" src="https://github.com/user-attachments/assets/e22628c0-4bc1-4cb4-b78e-27db415b223a" />
+
+    * you will be taken back to the menu for choosing a user from the list, please follow user guides ****To record upcoming care tasks**** or ****To record completed care tasks**** below to enter task using the new category and task you have created. 
 
 ### To record upcoming care tasks:
 * You will see a menu to select _new user_ or _current user_, select _current user_.
