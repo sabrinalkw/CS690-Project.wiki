@@ -91,11 +91,11 @@
 * Choose view tasks
 <img width="318" height="74" alt="image" src="https://github.com/user-attachments/assets/fefe89c7-9389-4b74-b554-8e1f880fa4d2" />
 
-<!--
-* Choose to _display all tasks_ or _filter tasks by user_.
--->
 
-* Enter _submit_ to quit. 
+* Choose to _display all tasks_ or _filter by user_.
+<img width="346" height="77" alt="image" src="https://github.com/user-attachments/assets/c66fbf64-d4eb-4de7-b903-09ac0e26c841" />
+
+* The tasks will be shown base on preference. Enter _submit_ to quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/1b10470e-f57d-4025-97b9-ccb046329c42" />
 
 
