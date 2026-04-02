@@ -153,11 +153,18 @@
 * Choose view tasks
 <img width="318" height="74" alt="image" src="https://github.com/user-attachments/assets/d05549e3-f03d-43df-b158-25779c746584" />
 
-<!--
-* Choose to _display all tasks_ or _filter tasks category_
-    * if _filter tasks category_ was chosen, choose task category from list to view tasks in chosen category
--->
+* Choose to _view all tasks_ or _filter by category_
+<img width="386" height="64" alt="image" src="https://github.com/user-attachments/assets/9fcd6e7f-c907-49b2-b17b-6c0292ea68bd" />
 
-* Enter _submit_ to quit. 
+* if _view all tasks_ was chosen. List of tasks will be displayed. Enter _submit_ to quit. 
 <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
+
+* if _filter by tasks_ was chosen, choose task category from list to view tasks in chosen category
+
+    *  <img width="215" height="92" alt="image" src="https://github.com/user-attachments/assets/8d0a2dfa-7ab8-455c-ab8f-fa928a13ea6a" />
+
+    *  List of tasks will be displayed. Enter _submit_ to quit. 
+
+    <img width="181" height="20" alt="image" src="https://github.com/user-attachments/assets/f6cc751f-5a79-439b-84d4-db68e806e24a" />
+
 
